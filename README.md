@@ -1,4 +1,4 @@
-# Gaza Tata3lam 🎓
+# Gaza Learns = Gaza Tata3lam 🎓
 ### Learning Without Limits
 
 ## 📖 About the Project
