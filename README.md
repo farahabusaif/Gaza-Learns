@@ -1,4 +1,5 @@
-# Gaza Learns = Gaza Tata3lam 🎓
+# Gaza Learns 🎓
+Gaza Tata3lam (غزة تتعلم)
 ### Learning Without Limits
 
 ## 📖 About the Project
@@ -13,6 +14,7 @@ Due to the ongoing wars and difficult circumstances in the region, access to the
 
 ## ☁️ Technologies & Concepts
 - Cloud Computing: Applying cloud computing concepts.
+- Edge Computing: Supporting offline access through local data storage.
 - Offline Learning: Learning without an internet connection.
 - Educational Technology: Using technology to support and improve education.
 
